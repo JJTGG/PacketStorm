@@ -1,6 +1,14 @@
 # PacketStorm
 
-Interactive 60fps system architecture and live traffic simulator built with React, TypeScript, Tailwind CSS, and HTML5 Canvas.
+> **Interactive simulation:** all traffic, faults, throughput and latency are synthetic. This is not an infrastructure monitoring system or a network load-testing service.
+
+[Live project](https://packetstorm-chi.vercel.app)
+
+![PacketStorm public interface](docs/portfolio/packetstorm-portfolio-2026-12-29.jpg)
+
+*Public interface captured 29 December 2026.*
+
+Interactive system architecture and synthetic traffic simulator built with React, TypeScript, Tailwind CSS, and HTML5 Canvas.
 
 ## Features
 - **7 Simulation Node Types**: Traffic Ingress, Rate Limiter (token bucket `429`), Edge Cache (cyan hit returns), Load Balancer (Round Robin / Least Connections + failover), App Server (bounded concurrency & `503` queue overflow), Message Queue (steady burst drain), and Database (non-linear connection pool contention).
